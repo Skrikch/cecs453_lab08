@@ -29,7 +29,7 @@ class MyApp extends StatelessWidget {
       title: 'Firebase Auth',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.purple),
         inputDecorationTheme: const InputDecorationTheme(
           border: OutlineInputBorder(),
         ),

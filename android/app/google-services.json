@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "944098803703",
+    "project_id": "cecs453-lab08-3f942",
+    "storage_bucket": "cecs453-lab08-3f942.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944098803703:android:fe7196c2e4e916c192f8f2",
+        "android_client_info": {
+          "package_name": "com.example.cecs453_lab08"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "944098803703-j3tnpoc8q96ghgmf3155sqndjtqnp093.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbgwuRX62cfBCfX8T8nihZhsJKmcmJ8qk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "944098803703-j3tnpoc8q96ghgmf3155sqndjtqnp093.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
